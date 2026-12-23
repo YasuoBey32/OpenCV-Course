@@ -31,7 +31,6 @@
 
 > **Operatör:** [Yusuf Alper](https://yusufalper.com.tr) · [github.com/YasuoBey32](https://github.com/YasuoBey32)
 >
-> **Forked from / orijinal kaynak:** [Akram-M-T-ALWAHEIDI/OpenCV-Course](https://github.com/Akram-M-T-ALWAHEIDI/OpenCV-Course) — kodların ilk kaynağı ve dosya eşleşmeleri için [KAYNAK.md](KAYNAK.md).
 
 ---
 
