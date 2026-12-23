@@ -1,8 +1,21 @@
-# 13. Morfolojik İşlemler
+<!-- OpenCV-Course :: OP-13 SHAPE-SHIFT -->
+```text
+╔══════════════════════════════════════════════════════════╗
+║ [ OP-13 ]  SHAPE-SHIFT                                   ║
+║ > /13-Morfolojik-Islemler                                ║
+║ > STATUS: ACTIVE   ::   OPERATOR: YUSUF ALPER            ║
+╚══════════════════════════════════════════════════════════╝
+```
+
+# ▓ OP-13 — 13. Morfolojik İşlemler
+
+> `[ OP-13 ]` · `[ SHAPE-SHIFT ]` · ⟵ [Karargâh / Ana README](../README.md)
+
+---
 
 Bu uygulama, ikili (siyah-beyaz) görüntülerdeki küçük lekeleri ve delikleri temizlemek için morfolojik işlemleri karşılaştırır.
 
-## Programın yaptığı işlemler
+## ▸ Programın yaptığı işlemler
 
 Program önce gürültü, küçük delikler ve çatlak içeren örnek bir maske oluşturur. Ardından altı farklı sonucu karşılaştırır:
 
@@ -15,12 +28,12 @@ Program önce gürültü, küçük delikler ve çatlak içeren örnek bir maske 
 
 Program her sonuç için parça ve delik sayısını, ayrıca beyaz piksel oranını terminale yazar. Kontur hiyerarşisi `cv2.RETR_CCOMP` ile incelenir.
 
-## Kullanılan kütüphaneler
+## ▸ Kullanılan kütüphaneler
 
 - OpenCV (`cv2`)
 - NumPy (`numpy`)
 
-## Çalıştırma
+## ▸ Çalıştırma
 
 Proje ana klasöründeyken:
 
@@ -34,6 +47,10 @@ Gerekli kütüphaneler kurulu değilse:
 pip install opencv-python numpy
 ```
 
-## Not
+## ▸ Not
 
 Bu uygulama gerçek bir dosya yerine kod içinde oluşturulan test maskesini kullanır. Sonuçları tek pencerede altı panel olarak gösterir. Pencereyi kapatmak için herhangi bir tuşa basın.
+
+---
+
+<sub>▓ OpenCV-Course · Operatör: <a href="https://yusufalper.com.tr">Yusuf Alper</a> · Orijinal kaynak ve kod atfı: <a href="../KAYNAK.md">KAYNAK.md</a></sub>

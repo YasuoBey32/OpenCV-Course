@@ -1,8 +1,21 @@
-# 19. Su Üstü Hedef Tespiti
+<!-- OpenCV-Course :: OP-19 SEA-WATCH -->
+```text
+╔══════════════════════════════════════════════════════════╗
+║ [ OP-19 ]  SEA-WATCH                                     ║
+║ > /19-Su-Ustu-Hedef-Tespiti                              ║
+║ > STATUS: ACTIVE   ::   OPERATOR: YUSUF ALPER            ║
+╚══════════════════════════════════════════════════════════╝
+```
+
+# ▓ OP-19 — 19. Su Üstü Hedef Tespiti
+
+> `[ OP-19 ]` · `[ SEA-WATCH ]` · ⟵ [Karargâh / Ana README](../README.md)
+
+---
 
 Bu uygulama, OpenCV ile su yüzeyindeki hedef olabilecek nesneleri tespit etmeyi gösterir. Program varsayılan olarak yapay bir deniz sahnesi oluşturur; istenirse kamera veya video kaynağı da kullanılabilir.
 
-## Kullanılan yöntemler
+## ▸ Kullanılan yöntemler
 
 - **Renk tabanlı tespit:** Görüntüyü LAB/CLAHE ile dengeler, HSV renk uzayında su rengini öğrenir ve sudan farklı bölgeleri maske olarak çıkarır.
 - **Parlama azaltma:** Çok parlak bölgeleri maske dışına alır.
@@ -11,7 +24,7 @@ Bu uygulama, OpenCV ile su yüzeyindeki hedef olabilecek nesneleri tespit etmeyi
 - **Morfolojik işlemler:** Açma ve kapama ile maskeleri temizler.
 - **Kontur analizi:** Alan, en-boy oranı ve doluluk oranına göre hedef adaylarını filtreler; merkez noktalarını hesaplar.
 
-## Çalıştırma
+## ▸ Çalıştırma
 
 Gerekli kütüphaneler:
 
@@ -27,7 +40,7 @@ python d19-su-ustu-hedef-tespiti.py
 
 Varsayılan olarak yapay deniz sahnesi açılır. Kamera veya video kullanmak için kod içindeki `calistir(None)` çağrısına kaynak verilebilir; örneğin kamera için `calistir(0)`.
 
-## Kontroller
+## ▸ Kontroller
 
 | Tuş | Görev |
 |---|---|
@@ -39,6 +52,10 @@ Varsayılan olarak yapay deniz sahnesi açılır. Kamera veya video kullanmak i�
 | `j` | Ufuk çizgisini aşağı taşı |
 | `q` | Programdan çık |
 
-## Not
+## ▸ Not
 
 Bu çalışma eğitim amaçlı bir görüntü işleme örneğidir. Tespit edilen bölgeler kesin olarak gerçek hedef veya nesne anlamına gelmez. Işık, su rengi, kamera açısı ve hareket koşulları sonuçları etkileyebilir.
+
+---
+
+<sub>▓ OpenCV-Course · Operatör: <a href="https://yusufalper.com.tr">Yusuf Alper</a> · Orijinal kaynak ve kod atfı: <a href="../KAYNAK.md">KAYNAK.md</a></sub>

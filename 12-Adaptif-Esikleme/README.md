@@ -1,8 +1,21 @@
-# 12. Adaptif Eşikleme
+<!-- OpenCV-Course :: OP-12 THRESHOLD-GATE -->
+```text
+╔══════════════════════════════════════════════════════════╗
+║ [ OP-12 ]  THRESHOLD-GATE                                ║
+║ > /12-Adaptif-Esikleme                                   ║
+║ > STATUS: ACTIVE   ::   OPERATOR: YUSUF ALPER            ║
+╚══════════════════════════════════════════════════════════╝
+```
+
+# ▓ OP-12 — 12. Adaptif Eşikleme
+
+> `[ OP-12 ]` · `[ THRESHOLD-GATE ]` · ⟵ [Karargâh / Ana README](../README.md)
+
+---
 
 Bu uygulama, canlı kamera görüntüsünde sabit eşikleme, Otsu eşikleme ve adaptif eşikleme yöntemlerini karşılaştırır.
 
-## Programın yaptığı işlemler
+## ▸ Programın yaptığı işlemler
 
 1. **Orijinal görüntü:** Kameradan görüntü alır. Kamera açılamazsa `veri/video/ornek.mp4` dosyasını yedek kaynak olarak dener.
 2. **Sabit eşikleme:** Belirlenen tek bir eşik değeriyle görüntüyü siyah-beyaz yapar.
@@ -11,7 +24,7 @@ Bu uygulama, canlı kamera görüntüsünde sabit eşikleme, Otsu eşikleme ve a
 
 Program, dört paneli aynı pencerede gösterir. Farklı ışık koşullarında yazılı bir kâğıt kullanarak yöntemleri karşılaştırabilirsiniz.
 
-## Klavye kontrolleri
+## ▸ Klavye kontrolleri
 
 | Tuş | İşlev |
 |---|---|
@@ -21,12 +34,12 @@ Program, dört paneli aynı pencerede gösterir. Farklı ışık koşullarında 
 | `m` | Gaussian ve Mean yöntemleri arasında geçiş yapar |
 | `q` | Programdan çıkar |
 
-## Kullanılan kütüphaneler
+## ▸ Kullanılan kütüphaneler
 
 - OpenCV (`cv2`)
 - NumPy (`numpy`)
 
-## Çalıştırma
+## ▸ Çalıştırma
 
 Proje ana klasöründeyken:
 
@@ -40,6 +53,10 @@ Gerekli kütüphaneler kurulu değilse:
 pip install opencv-python numpy
 ```
 
-## Not
+## ▸ Not
 
 Kamera erişimi gerekir. Kamera açılamazsa program yedek video dosyasını kullanmayı dener. Yedek video dosyası depoda bulunmuyorsa program görüntü kaynağı olmadığını bildirerek kapanır.
+
+---
+
+<sub>▓ OpenCV-Course · Operatör: <a href="https://yusufalper.com.tr">Yusuf Alper</a> · Orijinal kaynak ve kod atfı: <a href="../KAYNAK.md">KAYNAK.md</a></sub>
